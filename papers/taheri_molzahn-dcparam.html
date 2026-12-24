@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Optimizing Parameters of the DC Power Flow · Daniel K. Molzahn</title>
+<meta name="description" content="Many power system operation and planning problems use the DC power flow approximation to address computational challenges from the nonlinearity of the AC power flow equations. The DC power flow simplifies the AC power flow equations to a linear form that relates active power flows to phase angle dif">
+<meta name="author" content="Daniel K. Molzahn">
+<meta name="theme-color" content="#0A2846">
+<meta property="og:title" content="Optimizing Parameters of the DC Power Flow · Daniel K. Molzahn">
+<meta property="og:description" content="Many power system operation and planning problems use the DC power flow approximation to address computational challenges from the nonlinearity of the AC power flow equations. The DC power flow simplifies the AC power flow equations to a linear form that relates active power flows to phase angle dif">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://molzahn.github.io/img/molzahn_photo.jpg">
+<link rel="icon" href="../favicon.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico?v=2" sizes="any">
+<link rel="preload" href="../assets/fonts/roboto-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/montserrat-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css?v=0a679504">
+<meta name="citation_title" content="Optimizing Parameters of the DC Power Flow">
+<meta name="citation_author" content="Taheri, B.">
+<meta name="citation_author" content="Molzahn, D.K.">
+<meta name="citation_publication_date" content="2024/10">
+<meta name="citation_journal_title" content="Electric Power Systems Research">
+<meta name="citation_volume" content="235">
+<meta name="citation_issue" content="110719">
+<meta name="citation_pdf_url" content="https://molzahn.github.io/pubs/taheri_molzahn-dcparam.pdf">
+<link rel="canonical" href="https://molzahn.github.io/papers/taheri_molzahn-dcparam.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "@id": "https://molzahn.github.io/papers/taheri_molzahn-dcparam.html", "url": "https://molzahn.github.io/papers/taheri_molzahn-dcparam.html", "name": "Optimizing Parameters of the DC Power Flow", "headline": "Optimizing Parameters of the DC Power Flow", "author": [{"@type": "Person", "name": "B. Taheri"}, {"@type": "Person", "@id": "https://molzahn.github.io/#person", "name": "Daniel K. Molzahn", "url": "https://molzahn.github.io/"}], "datePublished": "2024-10", "abstract": "Many power system operation and planning problems use the DC power flow approximation to address computational challenges from the nonlinearity of the AC power flow equations. The DC power flow simplifies the AC power flow equations to a linear form that relates active power flows to phase angle differences across branches, parameterized by coefficients based on the branches' susceptances. Inspired by techniques for training machine learning models, this paper proposes an algorithm that seeks optimal coefficient and bias parameters to improve the DC power flow approximation's accuracy. Specifically, the proposed algorithm selects the coefficient and bias parameter values that minimize the discrepancy, across a specified set of operational scenarios, between the power flows given by the DC approximation and the power flows from the AC equations. Gradient-based optimization methods like Broyden-Fletcher-Goldfarb-Shanno (BFGS), Limited-Memory BFGS (L-BFGS), and Truncated Newton Conjugate-Gradient (TNC) enable solution of the proposed algorithm for large systems. After an off-line training phase, the optimized parameters are used to improve the accuracy of the DC power flow during on-line computations. Numerical results show several orders of magnitude improvements in accuracy relative to a hot-start DC power flow approximation across a range of test cases.", "isPartOf": {"@type": "Periodical", "name": "Electric Power Systems Research"}, "encoding": {"@type": "MediaObject", "contentUrl": "https://molzahn.github.io/pubs/taheri_molzahn-dcparam.pdf", "encodingFormat": "application/pdf"}}</script>
+</head>
+<body class="page-paper">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="mini"><p class="me"><a class="mh" href="../index.html">Daniel K. Molzahn</a></p><nav aria-label="Main"><a href="../index.html">Home</a><a href="../publications.html" aria-current=page>Publications</a><a href="../students.html">Group</a><a href="../code.html">Teaching &amp; Software</a><a href="../news.html">News</a><a href="../biography.html">Biography</a><a href="../molzahn_cv.pdf">CV</a></nav></header>
+<svg id="net" aria-hidden="true"></svg>
+<main class="content" id="main"><p class="back"><a href="../publications.html#taheri_molzahn-dcparam">← All publications</a></p><article class="paper"><p class="k" style="margin-top:1rem">Journal · 2024</p><h1 class="pt" style="font-size:1.9rem">Optimizing Parameters of the DC Power Flow</h1><div class="tap">B. Taheri and <b>D.K. Molzahn</b>, “<span class="title">Optimizing Parameters of the DC Power Flow</span>,” <i>Electric Power Systems Research</i>, vol. 235, no. 110719, October 2024. Presented at the <i>23rd Power Systems Computation Conference (PSCC)</i>, June 4-7, 2024.<div class="pub-links"><a class="pl pl-pdf" href="../pubs/taheri_molzahn-dcparam.pdf">PDF</a><a class="pl" href="https://www.sciencedirect.com/science/article/pii/S0378779624006059">ScienceDirect</a><a class="pl" href="https://github.com/molzahn/presentations/releases/download/slides/taheri_molzahn-dcparam-slides.pptx">Slides (PPTX)</a><a class="pl" href="https://github.com/molzahn/presentations/releases/download/slides/taheri_molzahn-dcparam-slides.pdf">Slides (PDF)</a><a class="pl pl-bib" href="../pubs/taheri_molzahn-dcparam.bib" data-bib="../pubs/taheri_molzahn-dcparam.bib">BibTeX</a></div></div><div class="divider"></div><a class="pg" href="../pubs/taheri_molzahn-dcparam.pdf" title="Open the paper"><img src="../img/firstpage/taheri_molzahn-dcparam.jpg" alt="First page of the paper" width="433" height="560" loading="lazy"></a><h2>Abstract</h2><div class="abs-body"><p>Many power system operation and planning problems use the DC power flow approximation to address computational challenges from the nonlinearity of the AC power flow equations. The DC power flow simplifies the AC power flow equations to a linear form that relates active power flows to phase angle differences across branches, parameterized by coefficients based on the branches' susceptances. Inspired by techniques for training machine learning models, this paper proposes an algorithm that seeks optimal coefficient and bias parameters to improve the DC power flow approximation's accuracy. Specifically, the proposed algorithm selects the coefficient and bias parameter values that minimize the discrepancy, across a specified set of operational scenarios, between the power flows given by the DC approximation and the power flows from the AC equations. Gradient-based optimization methods like Broyden-Fletcher-Goldfarb-Shanno (BFGS), Limited-Memory BFGS (L-BFGS), and Truncated Newton Conjugate-Gradient (TNC) enable solution of the proposed algorithm for large systems. After an off-line training phase, the optimized parameters are used to improve the accuracy of the DC power flow during on-line computations. Numerical results show several orders of magnitude improvements in accuracy relative to a hot-start DC power flow approximation across a range of test cases.</p></div><h2 style="margin-top:2rem;clear:both">Cite</h2><pre class="bib" tabindex="0" role="region" aria-label="BibTeX entry">@article{taheri_molzahn-dcparam,
+	author = {B. Taheri and D.K. Molzahn},
+	title = {{Optimizing Parameters of the DC Power Flow}},
+	journal = {Electric Power Systems Research},
+	volume = {235},
+	number = {110719},
+	month = {October},
+	note = {Presented at the 23rd Power Systems Computation Conference (PSCC), June 4-7, 2024},
+	year = {2024},
+	url = {https://www.sciencedirect.com/science/article/pii/S0378779624006059},
+}
+</pre></article><p class="colo"><a href="../colophon.html">Colophon</a> · updated Dec 23, 2026</p><footer class="gnd"><span class="g"><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2v12M5 14h18M8 19h12M11 24h6"/></svg><span>Daniel K. Molzahn · Georgia Tech ECE · <a href="mailto:molzahn@gatech.edu">molzahn@gatech.edu</a></span></span><a href="../students.html"><img src="../img/goal-wordmark.svg" alt="GOAL: Grid Optimization and Algorithms Lab (GOAL)" width="50" height="28" style="height:28px;width:auto"></a></footer></main>
+<script src="../assets/site.js?v=5b7bfc05" defer></script>
+</body>
+</html>

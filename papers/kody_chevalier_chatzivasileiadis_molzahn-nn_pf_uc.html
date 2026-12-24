@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modeling the AC Power Flow Equations with Optimally Compact Neural Networks: Application to Unit Commitment · Daniel K. Molzahn</title>
+<meta name="description" content="Nonlinear power flow constraints render a variety of power system optimization problems computationally intractable. Emerging research shows, however, that the nonlinear AC power flow equations can be successfully modeled using Neural Networks (NNs). These NNs can be exactly transformed into Mixed I">
+<meta name="author" content="Daniel K. Molzahn">
+<meta name="theme-color" content="#0A2846">
+<meta property="og:title" content="Modeling the AC Power Flow Equations with Optimally Compact Neural Networks: Application to Unit Commitment · Daniel K. Molzahn">
+<meta property="og:description" content="Nonlinear power flow constraints render a variety of power system optimization problems computationally intractable. Emerging research shows, however, that the nonlinear AC power flow equations can be successfully modeled using Neural Networks (NNs). These NNs can be exactly transformed into Mixed I">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://molzahn.github.io/img/molzahn_photo.jpg">
+<link rel="icon" href="../favicon.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico?v=2" sizes="any">
+<link rel="preload" href="../assets/fonts/roboto-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/montserrat-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css?v=0a679504">
+<meta name="citation_title" content="Modeling the AC Power Flow Equations with Optimally Compact Neural Networks: Application to Unit Commitment">
+<meta name="citation_author" content="Kody, A.">
+<meta name="citation_author" content="Chevalier, S.">
+<meta name="citation_author" content="Chatzivasileiadis, S.">
+<meta name="citation_author" content="Molzahn, D.K.">
+<meta name="citation_publication_date" content="2022/12">
+<meta name="citation_journal_title" content="Electric Power Systems Research">
+<meta name="citation_volume" content="213">
+<meta name="citation_issue" content="108282">
+<meta name="citation_pdf_url" content="https://molzahn.github.io/pubs/kody_chevalier_chatzivasileiadis_molzahn-nn_pf_uc.pdf">
+<link rel="canonical" href="https://molzahn.github.io/papers/kody_chevalier_chatzivasileiadis_molzahn-nn_pf_uc.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "@id": "https://molzahn.github.io/papers/kody_chevalier_chatzivasileiadis_molzahn-nn_pf_uc.html", "url": "https://molzahn.github.io/papers/kody_chevalier_chatzivasileiadis_molzahn-nn_pf_uc.html", "name": "Modeling the AC Power Flow Equations with Optimally Compact Neural Networks: Application to Unit Commitment", "headline": "Modeling the AC Power Flow Equations with Optimally Compact Neural Networks: Application to Unit Commitment", "author": [{"@type": "Person", "name": "A. Kody"}, {"@type": "Person", "name": "S. Chevalier"}, {"@type": "Person", "name": "S. Chatzivasileiadis"}, {"@type": "Person", "@id": "https://molzahn.github.io/#person", "name": "Daniel K. Molzahn", "url": "https://molzahn.github.io/"}], "datePublished": "2022-12", "abstract": "Nonlinear power flow constraints render a variety of power system optimization problems computationally intractable. Emerging research shows, however, that the nonlinear AC power flow equations can be successfully modeled using Neural Networks (NNs). These NNs can be exactly transformed into Mixed Integer Linear Programs (MILPs) and embedded inside challenging optimization problems, thus replacing nonlinearities that are intractable for many applications with tractable piecewise linear approximations. Such approaches, though, suffer from an explosion of the number of binary variables needed to represent the NN. Accordingly, this paper develops a technique for training an \"optimally compact\" NN, i.e., one that can represent the power flow equations with a sufficiently high degree of accuracy while still maintaining a tractable number of binary variables. We show that the resulting NN model is more expressive than both the DC and linearized power flow approximations when embedded inside of a challenging optimization problem (i.e., the AC unit commitment problem).", "isPartOf": {"@type": "Periodical", "name": "Electric Power Systems Research"}, "encoding": {"@type": "MediaObject", "contentUrl": "https://molzahn.github.io/pubs/kody_chevalier_chatzivasileiadis_molzahn-nn_pf_uc.pdf", "encodingFormat": "application/pdf"}}</script>
+</head>
+<body class="page-paper">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="mini"><p class="me"><a class="mh" href="../index.html">Daniel K. Molzahn</a></p><nav aria-label="Main"><a href="../index.html">Home</a><a href="../publications.html" aria-current=page>Publications</a><a href="../students.html">Group</a><a href="../code.html">Teaching &amp; Software</a><a href="../news.html">News</a><a href="../biography.html">Biography</a><a href="../molzahn_cv.pdf">CV</a></nav></header>
+<svg id="net" aria-hidden="true"></svg>
+<main class="content" id="main"><p class="back"><a href="../publications.html#kody_chevalier_chatzivasileiadis_molzahn-nn_pf_uc">← All publications</a></p><article class="paper"><p class="k" style="margin-top:1rem">Journal · 2022</p><h1 class="pt" style="font-size:1.9rem">Modeling the AC Power Flow Equations with Optimally Compact Neural Networks: Application to Unit Commitment</h1><div class="tap">A. Kody, S. Chevalier, S. Chatzivasileiadis, and <b>D.K. Molzahn</b>, “<span class="title">Modeling the AC Power Flow Equations with Optimally Compact Neural Networks: Application to Unit Commitment</span>,” <i>Electric Power Systems Research</i>, vol. 213, no. 108282, December 2022. Presented at the <i>22nd Power Systems Computation Conference (PSCC)</i>, June 27 - July 1, 2022.<div class="pub-links"><a class="pl pl-pdf" href="../pubs/kody_chevalier_chatzivasileiadis_molzahn-nn_pf_uc.pdf">PDF</a><a class="pl" href="https://www.sciencedirect.com/science/article/abs/pii/S0378779622004771">ScienceDirect</a><a class="pl" href="https://github.com/molzahn/presentations/releases/download/slides/kody_chevalier_chatzivasileiadis_molzahn-nn_pf_uc-slides.pptx">Slides (PPTX)</a><a class="pl" href="https://github.com/molzahn/presentations/releases/download/slides/kody_chevalier_chatzivasileiadis_molzahn-nn_pf_uc-slides.pdf">Slides (PDF)</a><a class="pl pl-bib" href="../pubs/kody_chevalier_chatzivasileiadis_molzahn-nn_pf_uc.bib" data-bib="../pubs/kody_chevalier_chatzivasileiadis_molzahn-nn_pf_uc.bib">BibTeX</a></div></div><div class="divider"></div><a class="pg" href="../pubs/kody_chevalier_chatzivasileiadis_molzahn-nn_pf_uc.pdf" title="Open the paper"><img src="../img/firstpage/kody_chevalier_chatzivasileiadis_molzahn-nn_pf_uc.jpg" alt="First page of the paper" width="433" height="560" loading="lazy"></a><h2>Abstract</h2><div class="abs-body"><p>Nonlinear power flow constraints render a variety of power system optimization problems computationally intractable. Emerging research shows, however, that the nonlinear AC power flow equations can be successfully modeled using Neural Networks (NNs). These NNs can be exactly transformed into Mixed Integer Linear Programs (MILPs) and embedded inside challenging optimization problems, thus replacing nonlinearities that are intractable for many applications with tractable piecewise linear approximations. Such approaches, though, suffer from an explosion of the number of binary variables needed to represent the NN. Accordingly, this paper develops a technique for training an "optimally compact" NN, i.e., one that can represent the power flow equations with a sufficiently high degree of accuracy while still maintaining a tractable number of binary variables. We show that the resulting NN model is more expressive than both the DC and linearized power flow approximations when embedded inside of a challenging optimization problem (i.e., the AC unit commitment problem).</p></div><h2 style="margin-top:2rem;clear:both">Cite</h2><pre class="bib" tabindex="0" role="region" aria-label="BibTeX entry">@article{kody_chevalier_chatzivasileiadis_molzahn-nn_pf_uc,
+	author = {A. Kody and S. Chevalier and S. Chatzivasileiadis and D.K. Molzahn},
+	title = {{Modeling the AC Power Flow Equations with Optimally Compact Neural Networks: Application to Unit Commitment}},
+	journal = {Electric Power Systems Research},
+	volume = {213},
+	number = {108282},
+	month = {December},
+	note = {Presented at the 22nd Power Systems Computation Conference (PSCC), June 27 - July 1, 2022},
+	year = {2022},
+	url = {https://www.sciencedirect.com/science/article/abs/pii/S0378779622004771},
+}
+</pre></article><p class="colo"><a href="../colophon.html">Colophon</a> · updated Dec 23, 2026</p><footer class="gnd"><span class="g"><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2v12M5 14h18M8 19h12M11 24h6"/></svg><span>Daniel K. Molzahn · Georgia Tech ECE · <a href="mailto:molzahn@gatech.edu">molzahn@gatech.edu</a></span></span><a href="../students.html"><img src="../img/goal-wordmark.svg" alt="GOAL: Grid Optimization and Algorithms Lab (GOAL)" width="50" height="28" style="height:28px;width:auto"></a></footer></main>
+<script src="../assets/site.js?v=5b7bfc05" defer></script>
+</body>
+</html>

@@ -1,1 +1,1 @@
-P. Panciatici, M.C. Campi, S. Garatti, S.H. Low, D.K. Molzahn, A.X. Sun, L. Wehenkel, "Advanced optimization methods for power systems," 18th Power Systems Computation Conference (PSCC), 18-22 August 2014.
+P. Panciatici, M.C. Campi, S. Garatti, S.H. Low, D.K. Molzahn, A.X. Sun, and L. Wehenkel, "Advanced Optimization Methods for Power Systems," 18th Power Systems Computation Conference (PSCC), August 18-22, 2014.

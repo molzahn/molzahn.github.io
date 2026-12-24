@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exploring OPF Feasible Spaces Using Nonlinear Programming and Continuation Methods · Daniel K. Molzahn</title>
+<meta name="description" content="Optimal power flow (OPF) is a key problem in the operation of electric power systems. This problem optimizes an objective function while satisfying constraints imposed by non-linear power flow equations and engineering limits. Due to their non-convexity, understanding OPF feasible spaces is essentia">
+<meta name="author" content="Daniel K. Molzahn">
+<meta name="theme-color" content="#0A2846">
+<meta property="og:title" content="Exploring OPF Feasible Spaces Using Nonlinear Programming and Continuation Methods · Daniel K. Molzahn">
+<meta property="og:description" content="Optimal power flow (OPF) is a key problem in the operation of electric power systems. This problem optimizes an objective function while satisfying constraints imposed by non-linear power flow equations and engineering limits. Due to their non-convexity, understanding OPF feasible spaces is essentia">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://molzahn.github.io/img/molzahn_photo.jpg">
+<link rel="icon" href="../favicon.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico?v=2" sizes="any">
+<link rel="preload" href="../assets/fonts/roboto-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/montserrat-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css?v=0a679504">
+<meta name="citation_title" content="Exploring OPF Feasible Spaces Using Nonlinear Programming and Continuation Methods">
+<meta name="citation_author" content="Narimani, M.R.">
+<meta name="citation_author" content="Madrigal, J.A.">
+<meta name="citation_author" content="Davis, K.R.">
+<meta name="citation_author" content="Molzahn, D.K.">
+<meta name="citation_publication_date" content="2026">
+<meta name="citation_conference_title" content="10th Texas Power and Energy Conference (TPEC)">
+<meta name="citation_pdf_url" content="https://molzahn.github.io/pubs/narimani_madrigal_davis_molzahn-nlp_cpf.pdf">
+<link rel="canonical" href="https://molzahn.github.io/papers/narimani_madrigal_davis_molzahn-nlp_cpf.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "@id": "https://molzahn.github.io/papers/narimani_madrigal_davis_molzahn-nlp_cpf.html", "url": "https://molzahn.github.io/papers/narimani_madrigal_davis_molzahn-nlp_cpf.html", "name": "Exploring OPF Feasible Spaces Using Nonlinear Programming and Continuation Methods", "headline": "Exploring OPF Feasible Spaces Using Nonlinear Programming and Continuation Methods", "author": [{"@type": "Person", "name": "M.R. Narimani"}, {"@type": "Person", "name": "J.A. Madrigal"}, {"@type": "Person", "name": "K.R. Davis"}, {"@type": "Person", "@id": "https://molzahn.github.io/#person", "name": "Daniel K. Molzahn", "url": "https://molzahn.github.io/"}], "datePublished": "2026", "abstract": "Optimal power flow (OPF) is a key problem in the operation of electric power systems. This problem optimizes an objective function while satisfying constraints imposed by non-linear power flow equations and engineering limits. Due to their non-convexity, understanding OPF feasible spaces is essential for improving solution algorithms. This paper presents an approach that employs local solvers and continuation power flow methods to visualize OPF feasible spaces. Starting from a particular feasible point, the approach iteratively solves a modified OPF problem to find an additional feasible point that maximizes the distance from the points computed in previous iterations. Subsequently, continuation power flow is executed between each pair of the computed points to discover additional feasible points. We demonstrate the proposed algorithm on test cases with up to several tens of buses.", "isPartOf": {"@type": "CreativeWork", "name": "10th Texas Power and Energy Conference (TPEC)"}, "encoding": {"@type": "MediaObject", "contentUrl": "https://molzahn.github.io/pubs/narimani_madrigal_davis_molzahn-nlp_cpf.pdf", "encodingFormat": "application/pdf"}}</script>
+</head>
+<body class="page-paper">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="mini"><p class="me"><a class="mh" href="../index.html">Daniel K. Molzahn</a></p><nav aria-label="Main"><a href="../index.html">Home</a><a href="../publications.html" aria-current=page>Publications</a><a href="../students.html">Group</a><a href="../code.html">Teaching &amp; Software</a><a href="../news.html">News</a><a href="../biography.html">Biography</a><a href="../molzahn_cv.pdf">CV</a></nav></header>
+<svg id="net" aria-hidden="true"></svg>
+<main class="content" id="main"><p class="back"><a href="../publications.html#narimani_madrigal_davis_molzahn-nlp_cpf">← All publications</a></p><article class="paper"><p class="k" style="margin-top:1rem">Conference · 2026</p><h1 class="pt" style="font-size:1.9rem">Exploring OPF Feasible Spaces Using Nonlinear Programming and Continuation Methods</h1><div class="tap">M.R. Narimani, J.A. Madrigal, K.R. Davis, and <b>D.K. Molzahn</b>, “<span class="title">Exploring OPF Feasible Spaces Using Nonlinear Programming and Continuation Methods</span>,” <i>10th Texas Power and Energy Conference (TPEC)</i>, February 8-10, 2026.<div class="pub-links"><a class="pl pl-pdf" href="../pubs/narimani_madrigal_davis_molzahn-nlp_cpf.pdf">PDF</a><a class="pl" href="https://ieeexplore.ieee.org/abstract/document/11513090/">IEEE Xplore</a><a class="pl pl-bib" href="../pubs/narimani_madrigal_davis_molzahn-nlp_cpf.bib" data-bib="../pubs/narimani_madrigal_davis_molzahn-nlp_cpf.bib">BibTeX</a></div></div><div class="divider"></div><a class="pg" href="../pubs/narimani_madrigal_davis_molzahn-nlp_cpf.pdf" title="Open the paper"><img src="../img/firstpage/narimani_madrigal_davis_molzahn-nlp_cpf.jpg" alt="First page of the paper" width="433" height="560" loading="lazy"></a><h2>Abstract</h2><div class="abs-body"><p>Optimal power flow (OPF) is a key problem in the operation of electric power systems. This problem optimizes an objective function while satisfying constraints imposed by non-linear power flow equations and engineering limits. Due to their non-convexity, understanding OPF feasible spaces is essential for improving solution algorithms. This paper presents an approach that employs local solvers and continuation power flow methods to visualize OPF feasible spaces. Starting from a particular feasible point, the approach iteratively solves a modified OPF problem to find an additional feasible point that maximizes the distance from the points computed in previous iterations. Subsequently, continuation power flow is executed between each pair of the computed points to discover additional feasible points. We demonstrate the proposed algorithm on test cases with up to several tens of buses.</p></div><h2 style="margin-top:2rem;clear:both">Cite</h2><pre class="bib" tabindex="0" role="region" aria-label="BibTeX entry">@inproceedings{narimani_madrigal_davis_molzahn-nlp_cpf,
+	author = {M.R. Narimani and J.A. Madrigal and K.R. Davis and D.K. Molzahn},
+	title = {{Exploring OPF Feasible Spaces Using Nonlinear Programming and Continuation Methods}},
+	booktitle = {10th Texas Power and Energy Conference (TPEC)},
+	note = {February 8-10, 2026},
+	year = {2026},
+	url = {https://ieeexplore.ieee.org/abstract/document/11513090/},
+}
+</pre></article><p class="colo"><a href="../colophon.html">Colophon</a> · updated Dec 23, 2026</p><footer class="gnd"><span class="g"><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2v12M5 14h18M8 19h12M11 24h6"/></svg><span>Daniel K. Molzahn · Georgia Tech ECE · <a href="mailto:molzahn@gatech.edu">molzahn@gatech.edu</a></span></span><a href="../students.html"><img src="../img/goal-wordmark.svg" alt="GOAL: Grid Optimization and Algorithms Lab (GOAL)" width="50" height="28" style="height:28px;width:auto"></a></footer></main>
+<script src="../assets/site.js?v=5b7bfc05" defer></script>
+</body>
+</html>

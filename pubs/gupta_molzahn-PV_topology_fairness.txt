@@ -1,1 +1,1 @@
-R. Gupta and D.K. Molzahn, "Improving Fairness in Photovoltaic Curtailments via Daily Topology Reconfiguration for Voltage Control in Power Distribution Networks," Applied Energy, vol. 400, no. 126543, December 2025.
+R.K. Gupta and D.K. Molzahn, "Improving Fairness in Photovoltaic Curtailment via Feedback-Driven Daily Topology Reconfiguration in Power Distribution Networks," Applied Energy, vol. 400, no. 126543, December 2025.

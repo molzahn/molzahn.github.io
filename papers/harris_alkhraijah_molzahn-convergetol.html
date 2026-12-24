@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Optimally Managing the Impacts of Convergence Tolerance for Distributed Optimal Power Flow · Daniel K. Molzahn</title>
+<meta name="description" content="The future power grid may rely on distributed optimization to determine the set-points for huge numbers of distributed energy resources. There has been significant work on applying distributed algorithms to optimal power flow (OPF) problems, which require separate computing agents to agree on shared">
+<meta name="author" content="Daniel K. Molzahn">
+<meta name="theme-color" content="#0A2846">
+<meta property="og:title" content="Optimally Managing the Impacts of Convergence Tolerance for Distributed Optimal Power Flow · Daniel K. Molzahn">
+<meta property="og:description" content="The future power grid may rely on distributed optimization to determine the set-points for huge numbers of distributed energy resources. There has been significant work on applying distributed algorithms to optimal power flow (OPF) problems, which require separate computing agents to agree on shared">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://molzahn.github.io/img/molzahn_photo.jpg">
+<link rel="icon" href="../favicon.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico?v=2" sizes="any">
+<link rel="preload" href="../assets/fonts/roboto-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/montserrat-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css?v=0a679504">
+<meta name="citation_title" content="Optimally Managing the Impacts of Convergence Tolerance for Distributed Optimal Power Flow">
+<meta name="citation_author" content="Harris, R.">
+<meta name="citation_author" content="Alkhraijah, M.">
+<meta name="citation_author" content="Molzahn, D.K.">
+<meta name="citation_publication_date" content="2025/09">
+<meta name="citation_journal_title" content="IEEE Transactions on Power Systems">
+<meta name="citation_volume" content="40">
+<meta name="citation_issue" content="5">
+<meta name="citation_firstpage" content="3901">
+<meta name="citation_lastpage" content="3913">
+<meta name="citation_pdf_url" content="https://molzahn.github.io/pubs/harris_alkhraijah_molzahn-convergetol.pdf">
+<link rel="canonical" href="https://molzahn.github.io/papers/harris_alkhraijah_molzahn-convergetol.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "@id": "https://molzahn.github.io/papers/harris_alkhraijah_molzahn-convergetol.html", "url": "https://molzahn.github.io/papers/harris_alkhraijah_molzahn-convergetol.html", "name": "Optimally Managing the Impacts of Convergence Tolerance for Distributed Optimal Power Flow", "headline": "Optimally Managing the Impacts of Convergence Tolerance for Distributed Optimal Power Flow", "author": [{"@type": "Person", "name": "R. Harris"}, {"@type": "Person", "name": "M. Alkhraijah"}, {"@type": "Person", "@id": "https://molzahn.github.io/#person", "name": "Daniel K. Molzahn", "url": "https://molzahn.github.io/"}], "datePublished": "2025-09", "abstract": "The future power grid may rely on distributed optimization to determine the set-points for huge numbers of distributed energy resources. There has been significant work on applying distributed algorithms to optimal power flow (OPF) problems, which require separate computing agents to agree on shared boundary variable values. Looser tolerances for the mismatches in these shared variables generally yield faster convergence at the expense of exacerbating constraint violations, but there is little quantitative understanding of how the convergence tolerance affects solution quality. To address this gap, we first quantify how convergence tolerance impacts constraint violations when the distributed OPF generator dispatch is applied to the power system. Using insights from this analysis, we then develop a bound tightening algorithm which guarantees that operating points from distributed OPF algorithms will not result in violations despite the possibility of shared variable mismatches within the convergence tolerance. We also explore how bounding the cumulative shared variable mismatches can prevent unnecessary conservativeness in the bound tightening. The proposed approach enables control of the trade-off between computational speed, which improves as the convergence tolerance increases, and distributed OPF solution cost, which increases with convergence tolerance due to tightened constraints, while ensuring feasibility.", "isPartOf": {"@type": "Periodical", "name": "IEEE Transactions on Power Systems"}, "encoding": {"@type": "MediaObject", "contentUrl": "https://molzahn.github.io/pubs/harris_alkhraijah_molzahn-convergetol.pdf", "encodingFormat": "application/pdf"}}</script>
+</head>
+<body class="page-paper">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="mini"><p class="me"><a class="mh" href="../index.html">Daniel K. Molzahn</a></p><nav aria-label="Main"><a href="../index.html">Home</a><a href="../publications.html" aria-current=page>Publications</a><a href="../students.html">Group</a><a href="../code.html">Teaching &amp; Software</a><a href="../news.html">News</a><a href="../biography.html">Biography</a><a href="../molzahn_cv.pdf">CV</a></nav></header>
+<svg id="net" aria-hidden="true"></svg>
+<main class="content" id="main"><p class="back"><a href="../publications.html#harris_alkhraijah_molzahn-convergetol">← All publications</a></p><article class="paper"><p class="k" style="margin-top:1rem">Journal · 2025</p><h1 class="pt" style="font-size:1.9rem">Optimally Managing the Impacts of Convergence Tolerance for Distributed Optimal Power Flow</h1><div class="tap">R. Harris, M. Alkhraijah, and <b>D.K. Molzahn</b>, “<span class="title">Optimally Managing the Impacts of Convergence Tolerance for Distributed Optimal Power Flow</span>,” <i>IEEE Transactions on Power Systems</i>, vol. 40, no. 5, pp. 3901-3913, September 2025.<div class="pub-links"><a class="pl pl-pdf" href="../pubs/harris_alkhraijah_molzahn-convergetol.pdf">PDF</a><a class="pl" href="https://ieeexplore.ieee.org/document/10874150">IEEE Xplore</a><a class="pl pl-bib" href="../pubs/harris_alkhraijah_molzahn-convergetol.bib" data-bib="../pubs/harris_alkhraijah_molzahn-convergetol.bib">BibTeX</a></div></div><div class="divider"></div><a class="pg" href="../pubs/harris_alkhraijah_molzahn-convergetol.pdf" title="Open the paper"><img src="../img/firstpage/harris_alkhraijah_molzahn-convergetol.jpg" alt="First page of the paper" width="433" height="560" loading="lazy"></a><h2>Abstract</h2><div class="abs-body"><p>The future power grid may rely on distributed optimization to determine the set-points for huge numbers of distributed energy resources. There has been significant work on applying distributed algorithms to optimal power flow (OPF) problems, which require separate computing agents to agree on shared boundary variable values. Looser tolerances for the mismatches in these shared variables generally yield faster convergence at the expense of exacerbating constraint violations, but there is little quantitative understanding of how the convergence tolerance affects solution quality. To address this gap, we first quantify how convergence tolerance impacts constraint violations when the distributed OPF generator dispatch is applied to the power system. Using insights from this analysis, we then develop a bound tightening algorithm which guarantees that operating points from distributed OPF algorithms will not result in violations despite the possibility of shared variable mismatches within the convergence tolerance. We also explore how bounding the cumulative shared variable mismatches can prevent unnecessary conservativeness in the bound tightening. The proposed approach enables control of the trade-off between computational speed, which improves as the convergence tolerance increases, and distributed OPF solution cost, which increases with convergence tolerance due to tightened constraints, while ensuring feasibility.</p></div><h2 style="margin-top:2rem;clear:both">Cite</h2><pre class="bib" tabindex="0" role="region" aria-label="BibTeX entry">@article{harris_alkhraijah_molzahn-convergetol,
+	author = {R. Harris and M. Alkhraijah and D.K. Molzahn},
+	title = {{Optimally Managing the Impacts of Convergence Tolerance for Distributed Optimal Power Flow}},
+	journal = {IEEE Transactions on Power Systems},
+	volume = {40},
+	number = {5},
+	pages = {3901--3913},
+	month = {September},
+	year = {2025},
+	url = {https://ieeexplore.ieee.org/document/10874150},
+}
+</pre></article><p class="colo"><a href="../colophon.html">Colophon</a> · updated Dec 23, 2026</p><footer class="gnd"><span class="g"><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2v12M5 14h18M8 19h12M11 24h6"/></svg><span>Daniel K. Molzahn · Georgia Tech ECE · <a href="mailto:molzahn@gatech.edu">molzahn@gatech.edu</a></span></span><a href="../students.html"><img src="../img/goal-wordmark.svg" alt="GOAL: Grid Optimization and Algorithms Lab (GOAL)" width="50" height="28" style="height:28px;width:auto"></a></footer></main>
+<script src="../assets/site.js?v=5b7bfc05" defer></script>
+</body>
+</html>

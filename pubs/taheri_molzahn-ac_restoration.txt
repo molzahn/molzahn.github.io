@@ -1,1 +1,1 @@
-B. Taheri and D.K. Molzahn, "AC Power Flow Feasibility Restoration via a State Estimation-Based Post-Processing Algorithm," Electric Power Systems Research, volume. 235, no. 110642, October 2024, presented at the 23rd Power Systems Computation Conference (PSCC).
+B. Taheri and D.K. Molzahn, "AC Power Flow Feasibility Restoration via a State Estimation-Based Post-Processing Algorithm," Electric Power Systems Research, vol. 235, no. 110642, October 2024. Presented at the 23rd Power Systems Computation Conference (PSCC), June 4-7, 2024.

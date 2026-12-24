@@ -1,1 +1,1 @@
-B. Taheri and D.K. Molzahn, "Optimizing Parameters of the DC Power Flow," Electric Power Systems Research, vol. 235, no. 110719, October 2024, presented at the 23rd Power Systems Computation Conference (PSCC), 2024.
+B. Taheri and D.K. Molzahn, "Optimizing Parameters of the DC Power Flow," Electric Power Systems Research, vol. 235, no. 110719, October 2024. Presented at the 23rd Power Systems Computation Conference (PSCC), June 4-7, 2024.

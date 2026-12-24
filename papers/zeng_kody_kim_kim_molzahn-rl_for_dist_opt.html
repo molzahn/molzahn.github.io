@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Reinforcement Learning Approach to Parameter Selection for Distributed Optimal Power Flow · Daniel K. Molzahn</title>
+<meta name="description" content="With the increasing penetration of distributed energy resources, distributed optimization algorithms have attracted significant attention for power systems applications due to their potential for superior scalability, privacy, and robustness to a single point-of-failure. The Alternating Direction Me">
+<meta name="author" content="Daniel K. Molzahn">
+<meta name="theme-color" content="#0A2846">
+<meta property="og:title" content="A Reinforcement Learning Approach to Parameter Selection for Distributed Optimal Power Flow · Daniel K. Molzahn">
+<meta property="og:description" content="With the increasing penetration of distributed energy resources, distributed optimization algorithms have attracted significant attention for power systems applications due to their potential for superior scalability, privacy, and robustness to a single point-of-failure. The Alternating Direction Me">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://molzahn.github.io/img/molzahn_photo.jpg">
+<link rel="icon" href="../favicon.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico?v=2" sizes="any">
+<link rel="preload" href="../assets/fonts/roboto-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/montserrat-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css?v=0a679504">
+<meta name="citation_title" content="A Reinforcement Learning Approach to Parameter Selection for Distributed Optimal Power Flow">
+<meta name="citation_author" content="Zeng, S.">
+<meta name="citation_author" content="Kody, A.">
+<meta name="citation_author" content="Kim, Y.">
+<meta name="citation_author" content="Kim, K.">
+<meta name="citation_author" content="Molzahn, D.K.">
+<meta name="citation_publication_date" content="2022/11">
+<meta name="citation_journal_title" content="Electric Power Systems Research">
+<meta name="citation_volume" content="212">
+<meta name="citation_issue" content="108546">
+<meta name="citation_pdf_url" content="https://molzahn.github.io/pubs/zeng_kody_kim_kim_molzahn-rl_for_dist_opt.pdf">
+<link rel="canonical" href="https://molzahn.github.io/papers/zeng_kody_kim_kim_molzahn-rl_for_dist_opt.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "@id": "https://molzahn.github.io/papers/zeng_kody_kim_kim_molzahn-rl_for_dist_opt.html", "url": "https://molzahn.github.io/papers/zeng_kody_kim_kim_molzahn-rl_for_dist_opt.html", "name": "A Reinforcement Learning Approach to Parameter Selection for Distributed Optimal Power Flow", "headline": "A Reinforcement Learning Approach to Parameter Selection for Distributed Optimal Power Flow", "author": [{"@type": "Person", "name": "S. Zeng"}, {"@type": "Person", "name": "A. Kody"}, {"@type": "Person", "name": "Y. Kim"}, {"@type": "Person", "name": "K. Kim"}, {"@type": "Person", "@id": "https://molzahn.github.io/#person", "name": "Daniel K. Molzahn", "url": "https://molzahn.github.io/"}], "datePublished": "2022-11", "abstract": "With the increasing penetration of distributed energy resources, distributed optimization algorithms have attracted significant attention for power systems applications due to their potential for superior scalability, privacy, and robustness to a single point-of-failure. The Alternating Direction Method of Multipliers (ADMM) is a popular distributed optimization algorithm; however, its convergence performance is highly dependent on the selection of penalty parameters, which are usually chosen heuristically. In this work, we use reinforcement learning (RL) to develop an adaptive penalty parameter selection policy for the AC optimal power flow (ACOPF) problem solved via ADMM with the goal of minimizing the number of iterations until convergence. We train our RL policy using deep Q-learning, and show that this policy can result in significantly accelerated convergence (up to a 59% reduction in the number of iterations compared to existing, curvature-informed penalty parameter selection methods). Furthermore, we show that our RL policy demonstrates promise for generalizability, performing well under unseen loading schemes as well as under unseen losses of lines and generators (up to a 50% reduction in iterations). This work thus provides a proof-of-concept for using RL for parameter selection in ADMM for power systems applications.", "isPartOf": {"@type": "Periodical", "name": "Electric Power Systems Research"}, "encoding": {"@type": "MediaObject", "contentUrl": "https://molzahn.github.io/pubs/zeng_kody_kim_kim_molzahn-rl_for_dist_opt.pdf", "encodingFormat": "application/pdf"}}</script>
+</head>
+<body class="page-paper">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="mini"><p class="me"><a class="mh" href="../index.html">Daniel K. Molzahn</a></p><nav aria-label="Main"><a href="../index.html">Home</a><a href="../publications.html" aria-current=page>Publications</a><a href="../students.html">Group</a><a href="../code.html">Teaching &amp; Software</a><a href="../news.html">News</a><a href="../biography.html">Biography</a><a href="../molzahn_cv.pdf">CV</a></nav></header>
+<svg id="net" aria-hidden="true"></svg>
+<main class="content" id="main"><p class="back"><a href="../publications.html#zeng_kody_kim_kim_molzahn-rl_for_dist_opt">← All publications</a></p><article class="paper"><p class="k" style="margin-top:1rem">Journal · 2022</p><h1 class="pt" style="font-size:1.9rem">A Reinforcement Learning Approach to Parameter Selection for Distributed Optimal Power Flow</h1><div class="tap">S. Zeng, A. Kody, Y. Kim, K. Kim, and <b>D.K. Molzahn</b>, “<span class="title">A Reinforcement Learning Approach to Parameter Selection for Distributed Optimal Power Flow</span>,” <i>Electric Power Systems Research</i>, vol. 212, no. 108546, November 2022. Presented at the <i>22nd Power Systems Computation Conference (PSCC)</i>, June 27 - July 1, 2022.<div class="pub-links"><a class="pl pl-pdf" href="../pubs/zeng_kody_kim_kim_molzahn-rl_for_dist_opt.pdf">PDF</a><a class="pl" href="https://www.sciencedirect.com/science/article/abs/pii/S0378779622006319">ScienceDirect</a><a class="pl pl-bib" href="../pubs/zeng_kody_kim_kim_molzahn-rl_for_dist_opt.bib" data-bib="../pubs/zeng_kody_kim_kim_molzahn-rl_for_dist_opt.bib">BibTeX</a></div></div><div class="divider"></div><a class="pg" href="../pubs/zeng_kody_kim_kim_molzahn-rl_for_dist_opt.pdf" title="Open the paper"><img src="../img/firstpage/zeng_kody_kim_kim_molzahn-rl_for_dist_opt.jpg" alt="First page of the paper" width="433" height="560" loading="lazy"></a><h2>Abstract</h2><div class="abs-body"><p>With the increasing penetration of distributed energy resources, distributed optimization algorithms have attracted significant attention for power systems applications due to their potential for superior scalability, privacy, and robustness to a single point-of-failure. The Alternating Direction Method of Multipliers (ADMM) is a popular distributed optimization algorithm; however, its convergence performance is highly dependent on the selection of penalty parameters, which are usually chosen heuristically. In this work, we use reinforcement learning (RL) to develop an adaptive penalty parameter selection policy for the AC optimal power flow (ACOPF) problem solved via ADMM with the goal of minimizing the number of iterations until convergence. We train our RL policy using deep Q-learning, and show that this policy can result in significantly accelerated convergence (up to a 59% reduction in the number of iterations compared to existing, curvature-informed penalty parameter selection methods). Furthermore, we show that our RL policy demonstrates promise for generalizability, performing well under unseen loading schemes as well as under unseen losses of lines and generators (up to a 50% reduction in iterations). This work thus provides a proof-of-concept for using RL for parameter selection in ADMM for power systems applications.</p></div><h2 style="margin-top:2rem;clear:both">Cite</h2><pre class="bib" tabindex="0" role="region" aria-label="BibTeX entry">@article{zeng_kody_kim_kim_molzahn-rl_for_dist_opt,
+	author = {S. Zeng and A. Kody and Y. Kim and K. Kim and D.K. Molzahn},
+	title = {{A Reinforcement Learning Approach to Parameter Selection for Distributed Optimal Power Flow}},
+	journal = {Electric Power Systems Research},
+	volume = {212},
+	number = {108546},
+	month = {November},
+	note = {Presented at the 22nd Power Systems Computation Conference (PSCC), June 27 - July 1, 2022},
+	year = {2022},
+	url = {https://www.sciencedirect.com/science/article/abs/pii/S0378779622006319},
+}
+</pre></article><p class="colo"><a href="../colophon.html">Colophon</a> · updated Dec 23, 2026</p><footer class="gnd"><span class="g"><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2v12M5 14h18M8 19h12M11 24h6"/></svg><span>Daniel K. Molzahn · Georgia Tech ECE · <a href="mailto:molzahn@gatech.edu">molzahn@gatech.edu</a></span></span><a href="../students.html"><img src="../img/goal-wordmark.svg" alt="GOAL: Grid Optimization and Algorithms Lab (GOAL)" width="50" height="28" style="height:28px;width:auto"></a></footer></main>
+<script src="../assets/site.js?v=5b7bfc05" defer></script>
+</body>
+</html>
